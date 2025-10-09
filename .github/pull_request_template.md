@@ -5,7 +5,7 @@
 
 ### Fixed Issues
 <!---
-    If relevant, please provide a list of fixed issues in the format magento/magento-cloud#<issue_number>.
+    If relevant, please provide a list of fixed issues in the format #<issue_number>.
     There could be 1 or more issues linked here and it will help us find some more information about the reasoning behind this change.
 -->
 
