@@ -5,8 +5,8 @@ The official Dart client for the apetito Product API. This package provides a co
 ## Features
 - Easy to Use: A simple, intuitive interface for interacting with the API.
 - Type-Safe: Work with strongly-typed Dart models for all API responses, reducing runtime errors.
-- OAuth2 Handled: Seamlessly handles authentication using the standard oauth2 package.
-- Official & Supported: Maintained and endorsed by the apetito team.
+- OAuth2 Handled: Seamlessly handles authentication using the standard OAuth2 package.
+- Official & Supported: Maintained and endorsed by the Apetito team.
 
 
 ## Getting Started
